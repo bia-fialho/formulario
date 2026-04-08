@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #c5fae1;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    color: rgb(70, 167, 135);
+    font-size: 80px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+label{
+    color: rgb(32, 87, 69);
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+form {
+    background: #7efbc1;
+    padding: 25px;
+    border-radius: 12px;
+    width: 400px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 8px rgb(31, 112, 85);
+
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: rgb(32, 87, 69);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: rgb(21, 56, 44);
+    transform: scale(1.03);
+}
+
+h3{
+    color:#3d6552;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+
+@media(max-width: 480px){
+    body{
+        font-size: 20px;
+        background-color: #d3a2e1;
+    }
+    h1{
+        font-size: 30px;
+        color:rgb(124, 18, 124)
+    }
+    h3{
+        font-size: 20px;
+        color: rgb(58, 14, 58);
+    }
+    form{
+        background-color: rgb(167, 18, 167);
+        width: 95%;
+        box-shadow: 0 4px 8px rgb(131, 41, 136);
+
+    }
+    label{
+        font-size: 17px;
+        color:rgb(244, 173, 244)
+    }
+    button{
+        background-color: rgb(85, 10, 85);
+        color: #d3a2e1;
+    }
+}
+
+@media(min-width: 481px) and (max-width:768px){
+    body{
+        background-color: rgb(255, 211, 218);
+    }
+    h1{
+        font-size: 60px;
+        color: palevioletred;
+    }
+    form{
+        width: 90%;
+        background-color: rgb(250, 191, 201);
+        box-shadow: 0 4px 8px rgb(197, 74, 129);
+    }
+    h3{
+        font-size: 40px;
+        color: rgb(186, 80, 98)
+    }
+    label{
+        font-size: 40px;
+        color: rgb(197, 74, 129);
+    }
+    button{
+        background-color: rgb(251, 93, 119);
+        color: rgb(145, 56, 71);
+        font-size: 30px;
+}
+}
